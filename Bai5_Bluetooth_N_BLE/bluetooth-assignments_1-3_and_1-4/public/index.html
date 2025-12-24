@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT DHT11 Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DHT11 Real-time Dashboard</h1>
+        </header>
+
+        <div class="controls">
+            <button id="connectBtn" class="btn primary">Start Monitoring</button>
+            <div id="status" class="status hidden">Status: Disconnected</div>
+
+            <div class="sensor-grid">
+                <div class="card temp-card">
+                    <div class="card-label">Nhiệt độ</div>
+                    <div class="card-value"><span id="tempVal">--</span>°C</div>
+                </div>
+                <div class="card humi-card">
+                    <div class="card-label">Độ ẩm</div>
+                    <div class="card-value"><span id="humiVal">--</span>%</div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="tempChart"></canvas>
+            </div>
+
+            <button id="disconnectBtn" class="btn secondary hidden">Stop</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <div id="toast" class="toast"></div>
+</body>
+</html>

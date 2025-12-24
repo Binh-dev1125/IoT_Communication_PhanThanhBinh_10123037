@@ -1,0 +1,129 @@
+/* Giao diện tổng thể */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+header h1 {
+  color: #1a73e8;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Khu vực hiển thị thông số (Cards) */
+.sensor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.temp-card {
+  background: linear-gradient(135deg, #ff5252, #ff1744);
+}
+
+.humi-card {
+  background: linear-gradient(135deg, #2196f3, #00b0ff);
+}
+
+.card-label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card-value {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Khu vực biểu đồ */
+.chart-container {
+  margin: 20px 0;
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+/* Nút bấm và trạng thái */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn.primary {
+  background-color: #1a73e8;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #1557b0;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+}
+
+.btn.secondary {
+  background-color: #ea4335;
+  color: white;
+}
+
+.status {
+  font-size: 13px;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Toast thông báo */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
